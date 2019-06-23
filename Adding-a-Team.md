@@ -1,0 +1,1 @@
+To add a team, you need to sign into your Dashboard on the [FIRST website](https://www.firstinspires.org).
