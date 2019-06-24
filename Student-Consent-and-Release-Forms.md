@@ -1,0 +1,3 @@
+Students who are 18 or older (FTC and FRC) can complete their own Consent and Release Forms. These students should follow the [instructions here](https://github.com/drewwhis/alabama-first-lego-league/wiki/Creating-an-Account) to create a FIRST account and then follow the [instructions here](https://github.com/drewwhis/alabama-first-lego-league/wiki/Complete-the-Consent-and-Release-Form) to complete their Consent and Release Form.
+
+Students under 18 **cannot** complete their own Consent and Release Form. This process requires a parent or guardian.
