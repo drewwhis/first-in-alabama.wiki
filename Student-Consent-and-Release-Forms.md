@@ -8,15 +8,15 @@ Once logged in, the parent/guardian should select the **PARENT/GUARDIAN - YOUTH*
 
 [[https://raw.githubusercontent.com/drewwhis/alabama-first-lego-league/master/images/parent-dashboard.png]]
 
-The first page shown requires information about the youth, including address, phone number, and birth date. For some of this information, it is possible to import the parent/guardian's information. If the student is 13 or older, FIRST will require a student email. The student **does not** have to create their own account. If they choose to create an account, though, it is important that they use the email address the parent/guardian indicates for them after the parent/guardian completes the process. Note that the youth email **cannot** be the same as the parent email. If the student is under 13, the form will not require an email address.
+The first page shown requires information about the youth, including address, phone number, and birth date. For some of this information, it is possible to import the parent/guardian's information. If the student is 13 or older, FIRST will require a student email *after* clicking **NEXT**. The student **does not** have to create their own account. If they choose to create an account, though, it is important that they use the email address the parent/guardian indicates for them after the parent/guardian completes the process. Note that the youth email **cannot** be the same as the parent email. If the student is under 13, the form will not require an email address. 
 
 [[https://raw.githubusercontent.com/drewwhis/alabama-first-lego-league/master/images/youth-profile.png]]
 
-After providing the basic information, the system will request information about the student's school. Provide the required information to continue.
+After providing the basic information, the system will request information about the student's school. Provide the required information and click **NEXT** to continue.
 
 [[https://raw.githubusercontent.com/drewwhis/alabama-first-lego-league/master/images/youth-school.png]]
 
-After providing school information, the system will allow the completion of the student's Consent and Release Form.
+After providing school information, the system will allow the completion of the student's Consent and Release Form. Click **ACCEPT** to sign it.
 
 [[https://raw.githubusercontent.com/drewwhis/alabama-first-lego-league/master/images/student-consent-and-release.png]]
 
@@ -24,4 +24,4 @@ Finally, the parent/guardian can apply the student to a team. This is not requir
 
 [[https://raw.githubusercontent.com/drewwhis/alabama-first-lego-league/master/images/apply-to-team.png]]
 
-After applying to a team, the student's profile is complete, and the team can accept their application.
+After clicking **APPLY**, the student's profile is complete, and the team (Lead Coach/Mentor 1 or 2) can accept their application.
