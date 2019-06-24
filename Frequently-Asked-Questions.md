@@ -5,3 +5,4 @@ How do I...
 - [Leave a Team](https://github.com/drewwhis/alabama-first-lego-league/wiki/Leaving-a-Team)
 - [Complete Youth Protection Policy Screening](https://github.com/drewwhis/alabama-first-lego-league/wiki/Complete-Youth-Protection-Policy-Screening)
 - [Complete the Consent and Release Form](https://github.com/drewwhis/alabama-first-lego-league/wiki/Complete-the-Consent-and-Release-Form)
+- [Volunteer for an Event](https://github.com/drewwhis/alabama-first-lego-league/wiki/Becoming-an-Event-Volunteer)
