@@ -3,4 +3,4 @@ How do I...
 - [Add a **NEW** Team](https://github.com/drewwhis/alabama-first-lego-league/wiki/Adding-a-NEW-Team)
 - [Leave a Team](https://github.com/drewwhis/alabama-first-lego-league/wiki/Leaving-a-Team)
 - Complete Youth Protection Policy Screening
-- Complete the Consent and Release Form
+- [Complete the Consent and Release Form](https://github.com/drewwhis/alabama-first-lego-league/wiki/Complete-the-Consent-and-Release-Form)
