@@ -1,1 +1,25 @@
-COMING SOON
+To volunteer at an event, log into your Dashboard on the [FIRST website](https://my.firstinspires.org/Dashboard/).
+
+In your Dashboard, make sure the **Volunteer Registration** tab is selected and click on the **Volunteer at an event** option.
+
+[[https://raw.githubusercontent.com/drewwhis/alabama-first-lego-league/master/images/event-volunteer.png]]
+
+On the **Volunteer Information** page, complete all required fields, including providing an emergency contact. The information provided here will be used by events to place you, provide meals, and provide event clothing.
+
+[[https://raw.githubusercontent.com/drewwhis/alabama-first-lego-league/master/images/volunteer-info.png]]
+
+On the **SEARCH FOR AN EVENT** page, you can apply event filters. You can filter by program (FLL Jr., FLL, FTC, and FRC) or by location. For example, if you only want to see events in Alabama, select it in the **State** dropdown. You can then click **APPLY FILTERS** at the bottom of the page. If you see an event you want to volunteer at in the right panel, click on the **VOLUNTEER** button for that event.
+
+[[https://raw.githubusercontent.com/drewwhis/alabama-first-lego-league/master/images/event.png]]
+
+On the top of the event's page, you can select the dates you are available. Either select **ALL DATES** or only specific dates for which you are available.
+
+[[https://raw.githubusercontent.com/drewwhis/alabama-first-lego-league/master/images/volunteer-dates.png]]
+
+On the bottom of the event's page, you have to option to indicate that you're volunteering with your employer. You can also select the roles you're interested in and rank them (or you can select **Assign me as needed**). Once you've selected and ranked all your preferred roles, click on **Next**.
+
+[[https://raw.githubusercontent.com/drewwhis/alabama-first-lego-league/master/images/volunteer-roles.png]]
+
+If you are affiliated with teams in the same program, you will have the opportunity to provide their team numbers. This allows the event staff to prevent assigning you in a role that would create a conflict of interest. Once complete, you will be presented with the **APPLICATION RECEIVED** page. You can click on the **BEGIN YOUTH PROTECTION SCREENING** button now, or you can follow the [instructions here](https://github.com/drewwhis/alabama-first-lego-league/wiki/Complete-Youth-Protection-Policy-Screening). Please note that event staff **CANNOT** assign you until you've completed Youth Protection Policy screening.
+
+[[https://raw.githubusercontent.com/drewwhis/alabama-first-lego-league/master/images/volunteer-app-received.png]]
