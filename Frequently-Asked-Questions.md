@@ -3,6 +3,7 @@
 - [How do I Add a **NEW** Team](https://github.com/drewwhis/alabama-first-lego-league/wiki/Adding-a-NEW-Team)
 - [How do I Leave a Team](https://github.com/drewwhis/alabama-first-lego-league/wiki/Leaving-a-Team)
 - [How do I Complete Youth Protection Policy Screening](https://github.com/drewwhis/alabama-first-lego-league/wiki/Complete-Youth-Protection-Policy-Screening)
+- [How do I Respond to Student Applications]()
 - [How do I Complete the Consent and Release Form](https://github.com/drewwhis/alabama-first-lego-league/wiki/Complete-the-Consent-and-Release-Form)
 - [How do I Volunteer for an Event](https://github.com/drewwhis/alabama-first-lego-league/wiki/Becoming-an-Event-Volunteer)
 - [How do Students Complete the Consent and Release Form](https://github.com/drewwhis/alabama-first-lego-league/wiki/Student-Consent-and-Release-Forms)
