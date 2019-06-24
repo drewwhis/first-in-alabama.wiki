@@ -2,7 +2,7 @@ Students who are 18 or older (FTC and FRC) can complete their own Consent and Re
 
 Students under 18 (all programs) **cannot** complete their own Consent and Release Form. This process requires a parent or guardian.
 
-To get started, the student's parent/guardian need to [create an account]() for themselves (**not** for the student). If the parent/guardian already has an account, then they can sign into their Dashboard on the [FIRST website]().
+To get started, the student's parent/guardian need to [create an account](https://github.com/drewwhis/alabama-first-lego-league/wiki/Creating-an-Account) for themselves (**not** for the student). If the parent/guardian already has an account, then they can sign into their Dashboard on the [FIRST website](https://my.firstinspires.org/Dashboard/).
 
 Once logged in, the parent/guardian should select the **PARENT/GUARDIAN - YOUTH** tab and click on the **ADD A YOUTH** button.
 
