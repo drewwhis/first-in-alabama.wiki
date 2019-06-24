@@ -23,3 +23,7 @@ On the bottom of the event's page, you have to option to indicate that you're vo
 If you are affiliated with teams in the same program, you will have the opportunity to provide their team numbers. This allows the event staff to prevent assigning you in a role that would create a conflict of interest. Once complete, you will be presented with the **APPLICATION RECEIVED** page. You can click on the **BEGIN YOUTH PROTECTION SCREENING** button now, or you can follow the [instructions here](https://github.com/drewwhis/alabama-first-lego-league/wiki/Complete-Youth-Protection-Policy-Screening). Please note that event staff **CANNOT** assign you until you've completed Youth Protection Policy screening.
 
 [[https://raw.githubusercontent.com/drewwhis/alabama-first-lego-league/master/images/volunteer-app-received.png]]
+
+If you are under the age of 18, then you won’t have the option to complete Youth Protection Screening (and it is not required for volunteers under 18). 
+
+All volunteers must complete the Consent and Release Form. If you are eighteen (18) or older, see the [instructions here](). 
