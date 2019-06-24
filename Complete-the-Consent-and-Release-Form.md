@@ -1,4 +1,4 @@
-# Completing the Consent and Release Form for Yourself
+If you are 18 or older, you can complete your own Consent and Release Form.
 
 In order to complete your own Consent and Release Form, sign into your Dashboard through the [FIRST website](https://my.firstinspires.org/Dashboard/).
 
@@ -11,9 +11,3 @@ On the **Profile** page, click on **YYYY FIRST Consent & Release Form** (where Y
 [[https://raw.githubusercontent.com/drewwhis/alabama-first-lego-league/master/images/consent-and-release.png]]
 
 When you've finished, you should see **Date Signed: MM/DD/YYYY** (where MM/DD/YYYY is the date you completed the form) to the right of the **YYYY FIRST Consent & Release Form** option.
-
-# Completing the Consent and Release Form for a Student
-
-Students can complete a paper form or a digital one through a parent/guardian's Dashboard.
-
-Digital Instructions Coming Soon!
