@@ -1,6 +1,7 @@
 - [How do I create an account?](https://github.com/drewwhis/alabama-first-lego-league/wiki/Creating-an-Account)
 - [How do I register an **existing** team?](https://github.com/drewwhis/alabama-first-lego-league/wiki/Register-an-EXISTING-Team)
 - [How do I add a **new** team?](https://github.com/drewwhis/alabama-first-lego-league/wiki/Adding-a-NEW-Team)
+- [How do I change my team's name?](https://github.com/drewwhis/alabama-first-lego-league/wiki/Changing-a-Team-Name)
 - [How do I leave a team?](https://github.com/drewwhis/alabama-first-lego-league/wiki/Leaving-a-Team)
 - [How do I complete Youth Protection Policy Screening?](https://github.com/drewwhis/alabama-first-lego-league/wiki/Complete-Youth-Protection-Policy-Screening)
 - [How do I respond to student applications?](https://github.com/drewwhis/alabama-first-lego-league/wiki/Responding-to-Student-Applications)
