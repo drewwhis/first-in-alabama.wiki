@@ -21,8 +21,6 @@ On the top of the event's page, you can select the dates you are available. Eith
 On the bottom of the event's page, you have to option to indicate that you're volunteering with your employer. You can also select the roles you're interested in and rank them (or you can select **Assign me as needed**). 
 
 You can learn more about the roles available through the various programs at the links below.
-
-Volunteer Roles:
 - [*FIRST* LEGO League Jr. (Ages 6 to 10)](https://www.firstinspires.org/resource-library/flljr/volunteer-role-descriptions)
 - [*FIRST* LEGO League (Ages 9 to 14)](https://www.firstinspires.org/resource-library/fll/volunteer-role-descriptions)
 - [*FIRST* Tech Challenge (Grades 7 to 12)](https://www.firstinspires.org/sites/default/files/uploads/resource_library/ftc/ftc-volunteer-role-descriptions.pdf)
