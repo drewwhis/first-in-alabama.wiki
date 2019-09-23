@@ -1,5 +1,8 @@
 Volunteers 18 and older can follow the instructions below. Volunteers under the age of 18 should follow the instructions for students to sign the Consent and Release Form, omitting the step to apply to a team, before following these steps. Those instructions are for the parent/guardian of the volunteer and can be found [here](https://github.com/drewwhis/alabama-first-lego-league/wiki/Student-Consent-and-Release-Forms).
 
+Roles:
+- [FLL](https://www.firstinspires.org/resource-library/fll/volunteer-role-descriptions)
+
 To volunteer at an event, log into your Dashboard on the [FIRST website](https://my.firstinspires.org/Dashboard/).
 
 In your Dashboard, make sure the **Volunteer Registration** tab is selected and click on the **Volunteer at an event** option.
