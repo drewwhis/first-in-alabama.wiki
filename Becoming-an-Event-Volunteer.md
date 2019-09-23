@@ -1,11 +1,5 @@
 Volunteers 18 and older can follow the instructions below. Volunteers under the age of 18 should follow the instructions for students to sign the Consent and Release Form, omitting the step to apply to a team, before following these steps. Those instructions are for the parent/guardian of the volunteer and can be found [here](https://github.com/drewwhis/alabama-first-lego-league/wiki/Student-Consent-and-Release-Forms).
 
-Volunteer Roles:
-- [*FIRST* LEGO League Jr. (Ages 6 to 10)](https://www.firstinspires.org/resource-library/flljr/volunteer-role-descriptions)
-- [*FIRST* LEGO League (Ages 9 to 14)](https://www.firstinspires.org/resource-library/fll/volunteer-role-descriptions)
-- [*FIRST* Tech Challenge (Grades 7 to 12)](https://www.firstinspires.org/sites/default/files/uploads/resource_library/ftc/ftc-volunteer-role-descriptions.pdf)
-- [*FIRST* Robotics Competition (Grades 9 to 12)](https://www.firstinspires.org/resource-library/frc/volunteer-event-roles-and-training-resources)
-
 To volunteer at an event, log into your Dashboard on the [FIRST website](https://my.firstinspires.org/Dashboard/).
 
 In your Dashboard, make sure the **Volunteer Registration** tab is selected and click on the **Volunteer at an event** option.
@@ -24,7 +18,17 @@ On the top of the event's page, you can select the dates you are available. Eith
 
 [[https://raw.githubusercontent.com/drewwhis/alabama-first-lego-league/master/images/volunteer-dates.png]]
 
-On the bottom of the event's page, you have to option to indicate that you're volunteering with your employer. You can also select the roles you're interested in and rank them (or you can select **Assign me as needed**). Once you've selected and ranked all your preferred roles, click on **Next**.
+On the bottom of the event's page, you have to option to indicate that you're volunteering with your employer. You can also select the roles you're interested in and rank them (or you can select **Assign me as needed**). 
+
+You can learn more about the roles available through the various programs at the links below.
+
+Volunteer Roles:
+- [*FIRST* LEGO League Jr. (Ages 6 to 10)](https://www.firstinspires.org/resource-library/flljr/volunteer-role-descriptions)
+- [*FIRST* LEGO League (Ages 9 to 14)](https://www.firstinspires.org/resource-library/fll/volunteer-role-descriptions)
+- [*FIRST* Tech Challenge (Grades 7 to 12)](https://www.firstinspires.org/sites/default/files/uploads/resource_library/ftc/ftc-volunteer-role-descriptions.pdf)
+- [*FIRST* Robotics Competition (Grades 9 to 12)](https://www.firstinspires.org/resource-library/frc/volunteer-event-roles-and-training-resources)
+
+Once you've selected and ranked all your preferred roles, click on **Next**.
 
 [[https://raw.githubusercontent.com/drewwhis/alabama-first-lego-league/master/images/volunteer-roles.png]]
 
