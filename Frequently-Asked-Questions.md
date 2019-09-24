@@ -8,3 +8,4 @@
 - [How do I complete the Consent and Release Form?](https://github.com/drewwhis/alabama-first-lego-league/wiki/Complete-the-Consent-and-Release-Form)
 - [How do students complete the Consent and Release Form?](https://github.com/drewwhis/alabama-first-lego-league/wiki/Student-Consent-and-Release-Forms)
 - [How do I volunteer for an event?](https://github.com/drewwhis/alabama-first-lego-league/wiki/Becoming-an-Event-Volunteer)
+- [How do I complete volunteer training and certification?](https://github.com/drewwhis/alabama-first-lego-league/wiki/Volunteer-Role-Certification)

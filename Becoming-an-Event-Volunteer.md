@@ -37,3 +37,5 @@ If you are affiliated with teams in the same program, you will have the opportun
 If you are under the age of 18, then you won’t have the option to complete Youth Protection Screening (and it is not required for volunteers under 18). 
 
 All volunteers must complete the Consent and Release Form. If you are eighteen (18) or older, see the [instructions here](https://github.com/drewwhis/alabama-first-lego-league/wiki/Complete-the-Consent-and-Release-Form). 
+
+Once you've been assigned to your role, you *may* be required to complete training and certification. If you have trainings and certifications to complete, you can follow [these instructions](https://github.com/drewwhis/alabama-first-lego-league/wiki/Volunteer-Role-Certification).
