@@ -1,3 +1,5 @@
+**Note**: The instructions for inviting a replacement can be performed for a contact other than yourself. To do so, simply click on the card for the contact you need to replace, rather than yourself.
+
 In order to leave a team, you need to sign into your Dashboard on the [FIRST website](https://my.firstinspires.org/Dashboard/).
 
 Make sure you are on the **MY TEAMS** tab. Expand the team you want to leave, making sure the triangle to the left of the team name is pointed downward. Under **Team Contacts/Roster**, expand the **Contact Options** button.
