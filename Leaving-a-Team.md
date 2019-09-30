@@ -1,4 +1,4 @@
-**Note**: The instructions for inviting a replacement can be performed for a contact other than yourself. To do so, simply click on the card for the contact you need to replace, rather than yourself.
+**Note**: The instructions for inviting a replacement can be performed for a contact other than yourself. To do so, simply click on the Options for the contact you need to replace, rather than yourself.
 
 In order to leave a team, you need to sign into your Dashboard on the [FIRST website](https://my.firstinspires.org/Dashboard/).
 
