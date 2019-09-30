@@ -7,6 +7,7 @@
 - [How do I respond to student applications?](https://github.com/drewwhis/alabama-first-lego-league/wiki/Responding-to-Student-Applications)
 - [How do I complete the Consent and Release Form?](https://github.com/drewwhis/alabama-first-lego-league/wiki/Complete-the-Consent-and-Release-Form)
 - [How do students complete the Consent and Release Form?](https://github.com/drewwhis/alabama-first-lego-league/wiki/Student-Consent-and-Release-Forms)
-- [How do I update my Contact Information?](https://github.com/drewwhis/alabama-first-lego-league/wiki/Updating-Contact-Information)
+- [How do I update my contact information?](https://github.com/drewwhis/alabama-first-lego-league/wiki/Updating-Contact-Information)
+- [How do I invite missing contacts?](https://github.com/drewwhis/alabama-first-lego-league/wiki/Inviting-Missing-Contacts)
 - [How do I volunteer for an event?](https://github.com/drewwhis/alabama-first-lego-league/wiki/Becoming-an-Event-Volunteer)
 - [How do I complete volunteer training and certification?](https://github.com/drewwhis/alabama-first-lego-league/wiki/Volunteer-Role-Certification)
