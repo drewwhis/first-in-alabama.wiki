@@ -8,6 +8,6 @@ If you have any questions about any of the material, including participation, fe
 
 Want to know more about our divisions?
 
-- [*FIRST*&reg; LEGO&reg; League Challenge]() for ages 9 to 14
-- [*FIRST*&reg; LEGO&reg; League Explore]() for ages 6 to 10
-- [*FIRST*&reg; LEGO&reg; League Discover]() for Pre-Kindergarten through First Grade
+- [*FIRST*&reg; LEGO&reg; League Challenge](https://github.com/drewwhis/alabama-first-lego-league/wiki/Challenge) for ages 9 to 14
+- [*FIRST*&reg; LEGO&reg; League Explore](https://github.com/drewwhis/alabama-first-lego-league/wiki/Explore) for ages 6 to 10
+- [*FIRST*&reg; LEGO&reg; League Discover](https://github.com/drewwhis/alabama-first-lego-league/wiki/Discover) for Pre-Kindergarten through First Grade
