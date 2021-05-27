@@ -4,7 +4,7 @@ Starting with the 2020-2021 season, there have been some structural changes to o
 
 Some highlights are captured here for easy reference. You can refer to the [*FIRST*&reg; website](https://www.firstinspires.org/robotics/fll) for more information.
 
-If you have any questions about any of the material, including participation, fees, and Class Pack vs. Traditional Teams, please reach out to your Program Delivery Partners.W
+If you have any questions about any of the material, including participation, fees, and Class Pack vs. Traditional Teams, please reach out to your Program Delivery Partners.
 
 ## Challenge
 
