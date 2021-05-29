@@ -6,6 +6,7 @@
 - [Resource Library](https://www.firstinspires.org/resource-library?flagged=All&combine=&field_content_type_value%5B%5D=first_lego_league&field_resource_library_tags_tid=All&sort_by=created_1)
 - [Core Values](https://www.firstinspires.org/robotics/fll/core-values)
 - [Innovation](https://www.firstinspires.org/community/innovation)
+- [Class Pack](https://info.firstinspires.org/class-pack/firstlegoleaguechallenge)
 
 
 ## Season Specific Links
