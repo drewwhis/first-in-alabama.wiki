@@ -9,7 +9,7 @@
 - [Innovation](https://www.firstinspires.org/community/innovation)
 - [Class Pack](https://info.firstinspires.org/class-pack/firstlegoleaguechallenge)
 
-* - We recommend that you purchase all materials through your Dashboard, but you can use this link to learn more!
+\* - We recommend that you purchase all materials through your Dashboard, but you can use this link to learn more!
 
 
 ## Season Specific Links
