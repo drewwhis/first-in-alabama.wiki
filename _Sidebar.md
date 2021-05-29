@@ -1,1 +1,1 @@
-Hello!
+[Home](https://github.com/drewwhis/alabama-first-lego-league/wiki)
