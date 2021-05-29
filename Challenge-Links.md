@@ -1,12 +1,15 @@
 # Challenge Links
 
 ## General Links
+- [LEGO&reg; SPIKE Prime Information](https://education.lego.com/en-us/products/lego-education-spike-prime-set/45678#confidence)*
 - [Challenge and Season Info](https://www.firstinspires.org/robotics/fll/challenge-and-season-info)
 - [Team Management Resources](https://www.firstinspires.org/resource-library/fll/challenge/team-management-resources)
 - [Resource Library](https://www.firstinspires.org/resource-library?flagged=All&combine=&field_content_type_value%5B%5D=first_lego_league&field_resource_library_tags_tid=All&sort_by=created_1)
 - [Core Values](https://www.firstinspires.org/robotics/fll/core-values)
 - [Innovation](https://www.firstinspires.org/community/innovation)
 - [Class Pack](https://info.firstinspires.org/class-pack/firstlegoleaguechallenge)
+
+* - We recommend that you purchase all materials through your Dashboard, but you can use this link to learn more!
 
 
 ## Season Specific Links
