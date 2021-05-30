@@ -1,4 +1,4 @@
-To change a team's name, you need to sign into your Dashboard on the [FIRST website](https://my.firstinspires.org/Dashboard/).
+To change a team's name, you need to sign into your Dashboard on the [*FIRST*&reg; website](https://my.firstinspires.org/Dashboard/).
 
 Once signed in, make sure you have the **MY TEAMS** tab selected, and expand the team whose name you wish to change (if it is not already expanded). You should click on the **Team Information** button, which will give you a menu. On that menu, select **Team Profile**.
 

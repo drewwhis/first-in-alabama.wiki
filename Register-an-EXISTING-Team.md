@@ -1,4 +1,4 @@
-To register an existing team, you need to sign into your Dashboard on the [FIRST website](https://my.firstinspires.org/Dashboard/).
+To register an existing team, you need to sign into your Dashboard on the [*FIRST*&reg; website](https://my.firstinspires.org/Dashboard/).
 
 Make sure you are on the **MY TEAMS** tab. Expand the team you want to register, making sure the triangle to the left of the team name is pointed downward. Under **Team Events**, click on **Review Outstanding Tasks**. If you do not see this option, then your team is Event Ready!
 

@@ -1,4 +1,4 @@
-To add a new team, you need to sign into your Dashboard on the [FIRST website](https://my.firstinspires.org/Dashboard/).
+To add a new team, you need to sign into your Dashboard on the [*FIRST*&reg; website](https://my.firstinspires.org/Dashboard/).
 
 Once signed in, make sure you have the **MY TEAMS** tab selected and click on **CREATE NEW TEAM(S)**.
 
