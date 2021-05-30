@@ -2,7 +2,7 @@ If you need to replace existing contacts for your team, you can follow [these in
 
 Start by logging into your Dashboard on the [*FIRST*<sup>&reg;</sup> website](https://www.firstinspires.org). Make sure that you are on the **MY TEAMS** tab. If the team you need to add contacts for hasn't been expanded, click on it to expand it.
 
-[[https://raw.githubusercontent.com/drewwhis/alabama-first-lego-league/master/images/register-existing.png]]
+[[https://i.imgur.com/nfhhxEt.png]]
 
 In the **Team Contacts/Roster** section, click on the button that says **Contact Options** to expand the menu. Select the option that says **Manage Contacts**.
 

@@ -2,7 +2,7 @@ To register an existing team, you need to sign into your Dashboard on the [FIRST
 
 Make sure you are on the **MY TEAMS** tab. Expand the team you want to register, making sure the triangle to the left of the team name is pointed downward. Under **Team Events**, click on **Review Outstanding Tasks**. If you do not see this option, then your team is Event Ready!
 
-[[https://raw.githubusercontent.com/drewwhis/alabama-first-lego-league/master/images/register-existing.png]]
+[[https://i.imgur.com/nfhhxEt.png]]
 
 In the pop-up, click on **Resolve** next to **Please review your team for missing payment** and complete directions for payment.
 
