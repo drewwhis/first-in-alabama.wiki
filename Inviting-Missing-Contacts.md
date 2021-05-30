@@ -6,15 +6,15 @@ Start by logging into your Dashboard on the [*FIRST*<sup>&reg;</sup> website](ht
 
 In the **Team Contacts/Roster** section, click on the button that says **Contact Options** to expand the menu. Select the option that says **Manage Contacts**.
 
-[[https://raw.githubusercontent.com/drewwhis/alabama-first-lego-league/master/images/manage-contacts.png]]
+[[https://i.imgur.com/rfQ9XhE.png]]
 
 To invite a contact, click on the button that says **INVITE CONTACTS**.
 
-[[https://raw.githubusercontent.com/drewwhis/alabama-first-lego-league/master/images/team-contacts.png]]
+[[https://i.imgur.com/x2BMPRv.png]]
 
 In the drop-down, select which contact you are inviting. In the other boxes, provide the contact's full name and email address.
 
-[[https://raw.githubusercontent.com/drewwhis/alabama-first-lego-league/master/images/invite-contacts.png]]
+[[https://i.imgur.com/tlamXU8.png]]
 
 The contact you invite will appear on the same page in the **Pending** section until they accept the invitation and complete their profile.
 

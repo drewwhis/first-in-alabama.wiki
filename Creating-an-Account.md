@@ -2,7 +2,7 @@ All coaches and lead mentors **must** have a FIRST account. We also recommend th
 
 To create a new account, click **Sign Up** in the upper right corner.
 
-[[https://raw.githubusercontent.com/drewwhis/alabama-first-lego-league/master/images/sign-up.png]]
+[[https://i.imgur.com/T9qLkZR.png]]
 
 When signing up, make sure to use an email address that you check regularly and that you use a password you will remember. Everything FIRST requires is handled through your Dashboard, and you will use the Dashboard from year to year with a single account.
 
@@ -12,7 +12,7 @@ Once you've logged in, there will be a series of dialog boxes outlining FIRST po
 
 After agreeing to the policies, you will be able to interact with your Dashboard. To finish your account, you will need to complete Profile information. In the upper right corner of the Dashboard, click on **Hello FirstName LastName** (where FirstName and LastName are your first and last names, respectively) to expand the menu. On the menu, choose **My Profile**.
 
-[[https://raw.githubusercontent.com/drewwhis/alabama-first-lego-league/master/images/dashboard.png]]
+[[https://i.imgur.com/QC1Fqz3.png]]
 
 On the new page, complete all required information to finish your profile. Please be aware that even though it may not be marked, you may be required to provide a phone number.
 
