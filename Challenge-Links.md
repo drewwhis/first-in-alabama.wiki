@@ -12,7 +12,7 @@
 ## Technical Links
 - [LEGO&reg; SPIKE Prime Information](https://education.lego.com/en-us/products/lego-education-spike-prime-set/45678#confidence)*
 - [LEGO&reg; SPIKE Prime Software](https://education.lego.com/en-us/downloads/spike-prime/software)
-- [LEGO&reg; MINDSTORMS EV3 Retirement](https://github.com/drewwhis/alabama-first-lego-league/wiki/EV3-Retirement)
+- [LEGO&reg; MINDSTORMS EV3 Retirement](EV3-Retirement)
 - [LEGO&reg; MINDSTORMS EV3 Software](https://education.lego.com/en-us/downloads/mindstorms-ev3/software#downloads)
 
 \* - We recommend that you purchase all materials through your Dashboard, but you can use this link to learn more!

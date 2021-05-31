@@ -17,5 +17,5 @@ After agreeing to the policies, you will be able to interact with your Dashboard
 On the new page, complete all required information to finish your profile. Please be aware that even though it may not be marked, you may be required to provide a phone number.
 
 After submitting this information, your account has been created! There are two more items you should complete once your account is created.
-- Everyone must complete the Consent and Release Form ([instructions here](./Complete-the-Consent-and-Release-Form)).
-- Coaches, mentors, and volunteers must complete Youth Protection Policy screening  ([instructions here](./Complete-Youth-Protection-Policy-Screening)).
+- Everyone must complete the Consent and Release Form ([instructions here](Complete-the-Consent-and-Release-Form)).
+- Coaches, mentors, and volunteers must complete Youth Protection Policy screening  ([instructions here](Complete-Youth-Protection-Policy-Screening)).

@@ -10,17 +10,17 @@
 - [*FIRST*&reg; Dashboard](https://login2.firstinspires.org/Account/Login)
 
 
-## [Challenge Links](https://github.com/drewwhis/alabama-first-lego-league/wiki/Challenge-Links)
+## [Challenge Links](Challenge-Links)
 
 Find useful links for *FIRST*&reg; LEGO&reg; League Challenge at the link above!
 
 
-## [Explore Links](https://github.com/drewwhis/alabama-first-lego-league/wiki/Explore-Links)
+## [Explore Links](Explore-Links)
 
 Find useful links for *FIRST*&reg; LEGO&reg; League Explore at the link above!
 
 
-## [Discover Links](https://github.com/drewwhis/alabama-first-lego-league/wiki/Discover-Links)
+## [Discover Links](Discover-Links)
 
 Find useful links for *FIRST*&reg; LEGO&reg; League Discover at the link above!
 
