@@ -1,5 +1,3 @@
-# LEGO&reg; MINDSTORMS EV3 Retirement
-
 The LEGO&reg; MINDSTORMS EV3 is retired as of summer 2021, and LEGO&reg; will support the EV3 software for two more years, until 2023. LEGO&reg; The old software was known as EV3 Lab and was retired as of March 1, 2021 on most platforms. The supported software is known as EV3 Classroom and looks similar to the Scratch programming language, for those familiar.
 
 LEGO&reg;'s replacement for the EV3 is the SPIKE Prime.

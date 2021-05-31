@@ -1,5 +1,3 @@
-# Explore Links
-
 ## General Links
 
 - [LEGO&reg; WeDo 2.0 Information](https://education.lego.com/en-us/products/lego-education-wedo-2-0-core-set/45300#confidence)*

@@ -1,6 +1,3 @@
-# Useful Links
-
-
 ## General Links
 
 - [*FIRST*&reg; LEGO&reg; League](https://www.firstinspires.org/robotics/fll)

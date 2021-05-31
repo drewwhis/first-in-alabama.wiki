@@ -1,5 +1,3 @@
-# Challenge Links
-
 ## General Links
 - [Challenge and Season Info](https://www.firstinspires.org/robotics/fll/challenge-and-season-info)
 - [Team Management Resources](https://www.firstinspires.org/resource-library/fll/challenge/team-management-resources)

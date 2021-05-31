@@ -1,5 +1,3 @@
-# Discover Links
-
 ## General Links
 
 - [Resource Library](https://www.firstinspires.org/resource-library?flagged=All&combine=&field_content_type_value%5B%5D=first_lego_league_discover&field_resource_library_tags_tid=All&field_resource_library_tags_tid=All&sort_by=created_1)

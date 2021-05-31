@@ -1,5 +1,3 @@
-# *FIRST*&reg; LEGO&reg; League
-
 Starting with the 2020-2021 season, there have been some structural changes to our program. If you were familiar with *FIRST*&reg; LEGO&reg; League, *FIRST*&reg; LEGO&reg; League Jr., or *FIRST*&reg; LEGO&reg; League Jr. Discovery Edition in past seasons, these programs are now all under the *FIRST*&reg; LEGO&reg; League umbrella as one unified program with three divisions.
 
 Some highlights are captured here for easy reference. You can refer to the [*FIRST*&reg; website](https://www.firstinspires.org/robotics/fll) for more information.
