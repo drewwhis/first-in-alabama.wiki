@@ -1,2 +1,2 @@
-- [Home](./Home)
-- [FAQ](./faq/Frequently-Asked-Questions)
+- [Home](Home)
+- [FAQ](Frequently-Asked-Questions)
