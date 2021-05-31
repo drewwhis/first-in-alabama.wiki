@@ -1,4 +1,4 @@
-If you need to replace existing contacts for your team, you can follow [these instructions](https://github.com/drewwhis/alabama-first-lego-league/wiki/Leaving-a-Team). If you need to add missing contacts, you can proceed with these directions.
+If you need to replace existing contacts for your team, you can follow [these instructions](./Leaving-a-Team). If you need to add missing contacts, you can proceed with these directions.
 
 Start by logging into your Dashboard on the [*FIRST*&reg; website](https://www.firstinspires.org). Make sure that you are on the **MY TEAMS** tab. If the team you need to add contacts for hasn't been expanded, click on it to expand it.
 

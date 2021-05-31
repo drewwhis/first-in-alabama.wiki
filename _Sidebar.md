@@ -1,1 +1,2 @@
-[Home](https://github.com/drewwhis/alabama-first-lego-league/wiki)
+- [Home](./Home)
+- [FAQ](./faq/Frequently-Asked-Questions)

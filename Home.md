@@ -12,6 +12,6 @@ To learn about the various offerings available from *FIRST*&reg; LEGO&reg; Leagu
 Find helpful information for *FIRST*&reg;, LEGO&reg;, and other resources by clicking the link above!
 
 
-## [Frequently Asked Questions](https://github.com/drewwhis/alabama-first-lego-league/wiki/Frequently-Asked-Questions)
+## [Frequently Asked Questions](./faq/Frequently-Asked-Questions)
 
 Find the answers to many of our most frequently asked questions by clicking the link above!

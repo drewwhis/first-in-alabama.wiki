@@ -6,7 +6,7 @@ In the upper right corner of the Dashboard, click on **Hello FirstName LastName*
 
 [[https://i.imgur.com/K1ndzcS.png]]
 
-If you do not see this option, you will either need to be added to a team, create a team, or register as a volunteer. To be added to an existing team, contact someone affiliated with the team to invite you. To create a new team, follow [these instructions](https://github.com/drewwhis/alabama-first-lego-league/wiki/Adding-a-NEW-Team). To create your volunteer account, follow [these instructions](https://github.com/drewwhis/alabama-first-lego-league/wiki/Becoming-an-Event-Volunteer).
+If you do not see this option, you will either need to be added to a team, create a team, or register as a volunteer. To be added to an existing team, contact someone affiliated with the team to invite you. To create a new team, follow [these instructions](./Adding-a-NEW-Team). To create your volunteer account, follow [these instructions](./Becoming-an-Event-Volunteer).
 
 At the bottom of the new page, click on the **GO TO SCREENING PARTNER** button. This will take you away from the official *FIRST*&reg; site to the webpage for the service *FIRST*&reg; contracts with to complete free background checks.
 

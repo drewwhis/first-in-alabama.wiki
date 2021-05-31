@@ -1,5 +1,5 @@
-Volunteers 18 and older can follow the instructions below. Volunteers under the age of 18 should follow the instructions for students to sign the Consent and Release Form, omitting the step to apply to a team, before following these steps. Those instructions are for the parent/guardian of the volunteer and can be found [here](https://github.com/drewwhis/alabama-first-lego-league/wiki/Student-Consent-and-Release-Forms).
-
+Volunteers 18 and older can follow the instructions below. Volunteers under the age of 18 should follow the instructions for students to sign the Consent and Release Form, omitting the step to apply to a team, before following these steps. Those instructions are for the parent/guardian of the volunteer and can be found [here](./Student-Consent-and-Release-Forms.md).
+  
 To volunteer at an event, log into your Dashboard on the [*FIRST*&reg; website](https://my.firstinspires.org/Dashboard/).
 
 In your Dashboard, make sure the **Volunteer Registration** tab is selected and click on the **Volunteer at an event** option.
@@ -30,12 +30,12 @@ Once you've selected and ranked all your preferred roles, click on **Next**.
 
 [[https://i.imgur.com/gV602Je.png]]
 
-If you are affiliated with teams in the same program, you will have the opportunity to provide their team numbers. This allows the event staff to prevent assigning you in a role that would create a conflict of interest. Once complete, you will be presented with the **APPLICATION RECEIVED** page. You can click on the **BEGIN YOUTH PROTECTION SCREENING** button now, or you can follow the [instructions here](https://github.com/drewwhis/alabama-first-lego-league/wiki/Complete-Youth-Protection-Policy-Screening). Please note that event staff **CANNOT** assign you until you've completed Youth Protection Policy screening.
+If you are affiliated with teams in the same program, you will have the opportunity to provide their team numbers. This allows the event staff to prevent assigning you in a role that would create a conflict of interest. Once complete, you will be presented with the **APPLICATION RECEIVED** page. You can click on the **BEGIN YOUTH PROTECTION SCREENING** button now, or you can follow the [instructions here](./Complete-Youth-Protection-Policy-Screening). Please note that event staff **CANNOT** assign you until you've completed Youth Protection Policy screening.
 
 [[https://i.imgur.com/lAFmEni.png]]
 
 If you are under the age of 18, then you won’t have the option to complete Youth Protection Screening (and it is not required for volunteers under 18). 
 
-All volunteers must complete the Consent and Release Form. If you are eighteen (18) or older, see the [instructions here](https://github.com/drewwhis/alabama-first-lego-league/wiki/Complete-the-Consent-and-Release-Form). 
+All volunteers must complete the Consent and Release Form. If you are eighteen (18) or older, see the [instructions here](./Complete-the-Consent-and-Release-Form). 
 
-Once you've been assigned to your role, you *may* be required to complete training and certification. If you have trainings and certifications to complete, you can follow [these instructions](https://github.com/drewwhis/alabama-first-lego-league/wiki/Volunteer-Role-Certification).
+Once you've been assigned to your role, you *may* be required to complete training and certification. If you have trainings and certifications to complete, you can follow [these instructions](./Volunteer-Role-Certification).
