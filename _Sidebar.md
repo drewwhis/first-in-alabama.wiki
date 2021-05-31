@@ -1,2 +1,4 @@
 - [Home](Home)
+- [*FIRST*&reg; LEGO&reg; League](FIRST-LEGO-League)
 - [FAQ](Frequently-Asked-Questions)
+- [Useful Links](Useful-Links)
