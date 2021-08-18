@@ -19,11 +19,13 @@
 
 ## Season Specific Links
 
-Be aware that these links may apply to the previous season rather than the current season! We will update them as the new materials are available. The links for the new season should be updated by the end of August. Years are included in the name for clarity.
+Be aware that these links may apply to the previous season rather than the current season! We will update them as the new materials are available. The links for the new season should be updated by Season Launch. Years are included in the name for clarity.
 
-- [Challenge, Updates, and Resources (2020-2021)](https://www.firstinspires.org/resource-library/fll/challenge/challenge-and-resources)
-- [Rubrics (2020-2021)](https://firstinspiresst01.blob.core.windows.net/first-game-changers/fll-challenge/Rubrics.pdf)
-- [Participation Rules (2020-2021)](https://firstinspiresst01.blob.core.windows.net/first-game-changers/fll-challenge/Participation%20Rules.pdf)
-- [Robot Game Rulebook (2020-2021)](https://firstinspiresst01.blob.core.windows.net/first-game-changers/fll-challenge/FLL-Challenge-RGR-Final.pdf)
-- [Robot Game Scoresheet (2020-2021)](https://firstinspiresst01.blob.core.windows.net/first-game-changers/fll-challenge/RePLAY-Scoresheet-for-scoring-software-without-scores-1-page.pdf)
-- [Judging Session Flowchart (2020-2021)](https://firstinspiresst01.blob.core.windows.net/first-game-changers/fll-challenge/Judging-Session-for-Teams.pdf)
+- [Challenge, Updates, and Resources (2021-2022)](https://www.firstinspires.org/resource-library/fll/challenge/challenge-and-resources)
+- [Rubrics (2021-2022)](http://firstinspiresst01.blob.core.windows.net/first-forward/fll-challenge/fll-challenge-cargo-connect-rubrics-2021-22.pdf)
+- [Participation Rules (2021-2022)](https://firstinspiresst01.blob.core.windows.net/first-game-changers/fll-challenge/Participation%20Rules.pdf)
+- [Robot Game Rulebook (2021-2022)](https://firstinspiresst01.blob.core.windows.net/first-forward/fll-challenge/fll-challenge-cargo-connect-robot-game-rulebook.pdf)
+- [Robot Game Rulebook - Interactive (2021-2022)](https://firstinspiresst01.blob.core.windows.net/first-forward/fll-challenge/interactive-robot-game-rulebook/content/index.html)
+- [Judging Session Flowchart (2021-2022)](https://firstinspiresst01.blob.core.windows.net/first-forward/fll-challenge/fll-challenge-cargo-connect-judging-session-flowchart%202021.pdf)
+- [Mission Model Instructions (2021-2022)](https://www.firstlegoleague.org/season#resources)
+- [Mission Model Notes (2021-2022)](Mission-Model-Notes)
