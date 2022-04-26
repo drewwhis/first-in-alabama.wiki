@@ -1,4 +1,4 @@
-To register an existing team, you need to sign into your Dashboard on the [*FIRST*&reg; website](https://my.firstinspires.org/Dashboard/).
+To register an existing team, you need to sign into your Dashboard on the [*FIRST*<sup>&reg;</sup> website](https://my.firstinspires.org/Dashboard/).
 
 Make sure you are on the **MY TEAMS** tab.
 

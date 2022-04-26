@@ -1,6 +1,6 @@
 Volunteers 18 and older can follow the instructions below. Volunteers under the age of 18 should follow the instructions for students to sign the Consent and Release Form, omitting the step to apply to a team, before following these steps. Those instructions are for the parent/guardian of the volunteer and can be found [here](Student-Consent-and-Release-Forms.md).
   
-To volunteer at an event, log into your Dashboard on the [*FIRST*&reg; website](https://my.firstinspires.org/Dashboard/).
+To volunteer at an event, log into your Dashboard on the [*FIRST*<sup>&reg;</sup> website](https://my.firstinspires.org/Dashboard/).
 
 In your Dashboard, make sure the **Volunteer Registration** tab is selected and click on the **Volunteer at an event** option.
 
@@ -21,10 +21,10 @@ On the top of the event's page, you can select the dates you are available. Eith
 On the bottom of the event's page, you have to option to indicate that you're volunteering with your employer. You can also select the roles you're interested in and rank them (or you can select **Assign me as needed**). 
 
 You can learn more about the roles available through the various programs at the links below.
-- [*FIRST*&reg; LEGO&reg; League Explore (Ages 6 to 10)](https://www.firstinspires.org/resource-library/fll/explore/volunteer-role-descriptions)
-- [*FIRST*&reg; LEGO&reg; League Challenge (Ages 9 to 14)](https://www.firstinspires.org/resource-library/fll/challenge/volunteer-role-descriptions)
-- [*FIRST*&reg; Tech Challenge (Grades 7 to 12)](https://www.firstinspires.org/sites/default/files/uploads/resource_library/ftc/ftc-volunteer-role-descriptions.pdf)
-- [*FIRST*&reg; Robotics Competition (Grades 9 to 12)](https://www.firstinspires.org/resource-library/frc/volunteer-event-roles-and-training-resources)
+- [*FIRST*<sup>&reg;</sup> LEGO<sup>&reg;</sup> League Explore](https://www.firstinspires.org/resource-library/fll/explore/volunteer-role-descriptions)
+- [*FIRST* LEGO League Challenge](https://www.firstinspires.org/resource-library/fll/challenge/volunteer-role-descriptions)
+- [*FIRST*<sup>&reg;</sup> Tech Challenge (Grades 7 to 12)](https://www.firstinspires.org/sites/default/files/uploads/resource_library/ftc/ftc-volunteer-role-descriptions.pdf)
+- [*FIRST*<sup>&reg;</sup> Robotics Competition (Grades 9 to 12)](https://www.firstinspires.org/resource-library/frc/volunteer-event-roles-and-training-resources)
 
 Once you've selected and ranked all your preferred roles, click on **Next**.
 

@@ -1,6 +1,6 @@
 If you are 18 or older, you can complete your own Consent and Release Form.
 
-In order to complete your own Consent and Release Form, sign into your Dashboard through the [*FIRST*&reg; website](https://my.firstinspires.org/Dashboard/).
+In order to complete your own Consent and Release Form, sign into your Dashboard through the [*FIRST*<sup>&reg;</sup> website](https://my.firstinspires.org/Dashboard/).
 
 In the upper right corner of the Dashboard, click on **Hello FirstName LastName** (where FirstName and LastName are your first and last names, respectively) to expand the menu. On the menu, choose **Acknowledgement Forms**.
 

@@ -1,4 +1,4 @@
-To update your contact information, log into your Dashboard on the [*FIRST*&reg; website](https://www.firstinspires.org).
+To update your contact information, log into your Dashboard on the [*FIRST*<sup>&reg;</sup> website](https://www.firstinspires.org).
 
 Once you've logged in, click on your name in the top-right corner of the screen to expand the menu. With you menu expanded, select **My Profile**.
 

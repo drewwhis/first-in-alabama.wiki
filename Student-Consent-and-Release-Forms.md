@@ -1,1 +1,0 @@
-*FIRST*&reg; has this information available on the [Youth Team Member Registration page](https://www.firstinspires.org/resource-library/youth-registration-system).

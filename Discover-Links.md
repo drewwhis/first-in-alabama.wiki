@@ -6,4 +6,4 @@
 
 ## Season Specific Links
 
-Since *FIRST*&reg; LEGO&reg; League Discover is **not** an event-driven program, we do not have season specific resources to share.
+Since *FIRST*<sup>&reg;</sup> LEGO<sup>&reg;</sup> League Discover is **not** an event-driven program, we do not have season specific resources to share.

@@ -1,4 +1,4 @@
-Some volunteer roles require training and certification through the Dashboard (most commonly the *FIRST*&reg; LEGO&reg; League Challenge judging roles).
+Some volunteer roles require training and certification through the Dashboard.
 
 If you have training to complete, there are two ways you can access the materials and quizzes. These options will be visible if you have been **assigned** to a role **that requires** certification.
 
