@@ -21,6 +21,8 @@ Class Pack is a curricular approach to *FIRST* LEGO League Challenge, whereby a 
 - \$95 Challenge Set (annually)
 - \$450 LEGO SPIKE<sup>&trade;</sup> Prime (reusable)
 - \$150 (estimated) Event Registration (annual)
+- \$50 Pack of 10 Engineering Notebooks (optional, annual)
+- \$35 Additional Challenge Mat (optional, annual)
 - Miscellaneous Fees (team shirts, extra LEGO pieces, Innovation Project materials, *etc*.)
 
 [Class Pack](https://info.firstinspires.org/class-pack/firstlegoleaguechallenge)
