@@ -13,7 +13,7 @@
 - [LEGO MINDSTORMS<sup>&trade;</sup> EV3 Retirement](EV3-Retirement)
 - [LEGO MINDSTORMS EV3 Software](https://education.lego.com/en-us/downloads/mindstorms-ev3/software#downloads)
 
-\* - We recommend that you purchase all materials through your Dashboard, but you can use this link to learn more!
+\* - We recommend that you purchase all materials through your Dashboard, since most products include more than the public versions, but you can use this link to learn more!
 
 
 
