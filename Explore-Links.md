@@ -12,4 +12,4 @@
 
 Be aware that these links may apply to the previous season rather than the current season! We will update them as the new materials are available. The links for the new season should be updated by Season Launch. Years are included in the name for clarity.
 
-- [Challenge and Resources (2021-2022)](https://www.firstinspires.org/resource-library/fll/explore/challenge-and-resources)
+- [Challenge and Resources (2022-2023)](https://www.firstinspires.org/resource-library/fll/explore/challenge-and-resources)
