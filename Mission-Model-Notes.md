@@ -1,4 +1,4 @@
-## Build Notes
+## Build Notes (SUPERPOWERED<sup>SM</sup>)
 
 There are 16 sets of numbered bags. There are four lose pieces (identical black rectangles). There are three unmarked bags that have parts that will be pulled into multiple models, so be aware. If you’re looking for the Brick Separator, you’ll find it in the largest Bag 14, the Innovation Project model pieces.
 

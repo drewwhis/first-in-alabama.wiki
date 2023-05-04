@@ -16,5 +16,5 @@ Class Pack is a curricular approach to *FIRST* LEGO League Discover, whereby a s
 
 [Class Pack](https://info.firstinspires.org/class-pack/firstlegoleaguediscover)
 - \$195 for curricular materials for eight students (annually)
-- \$175 (each) for the LEGO DUPLO STEAM Park Set, one per eight students recommended (reusable)
-- \$250 Professional Development (recommended)
+- \$209.95 (each) for the LEGO DUPLO STEAM Park Set, one per eight students recommended (reusable)
+- \$300 Professional Development (recommended)

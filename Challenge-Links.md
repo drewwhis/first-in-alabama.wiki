@@ -17,7 +17,7 @@
 
 
 
-## Season Specific Links
+## Season Specific Links (SUPERPOWERED<sup>SM</sup>)
 
 Be aware that these links may apply to the previous season rather than the current season! We will update them as the new materials are available. The links for the new season should be updated by Season Launch. Years are included in the name for clarity.
 

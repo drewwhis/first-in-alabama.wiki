@@ -18,12 +18,12 @@ Class Pack is a curricular approach to *FIRST* LEGO League Explore, whereby a sc
 
 [Traditional Team](https://www.firstinspires.org/node/4156)
 - \$125 Team Registration and Explore Set (annually)
-- \$265 LEGO Education SPIKE<sup>&trade;</sup> Essential (reusable)
+- \$294 LEGO Education SPIKE<sup>&trade;</sup> Essential (reusable)
 - \$40 Pack of 10 Engineering Notebooks (optional, annual)
 - \$25 (estimated) Event Registration (annual)
 - Miscellaneous Fees (team shirts, extra LEGO pieces, presentation materials, *etc*.)
 
 [Class Pack](https://info.firstinspires.org/class-pack/firstlegoleagueexplore)
 - \$695 for curricular materials for 24 students (annually)
-- \$265 LEGO Education SPIKE Essential (reusable), one per four students recommended (reusable)
-- \$500 Professional Development (recommended)
+- \$319.95 LEGO Education SPIKE Essential (reusable), one per four students recommended (reusable)
+- \$600 Professional Development (recommended)
