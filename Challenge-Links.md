@@ -16,16 +16,17 @@
 \* - We recommend that you purchase all materials through your Dashboard, since most products include more than the public versions, but you can use this link to learn more!
 
 
-
-## Season Specific Links (SUPERPOWERED<sup>SM</sup>)
+## Season Specific Links (MASTERPIECE<sup>SM</sup>)
 
 Be aware that these links may apply to the previous season rather than the current season! We will update them as the new materials are available. The links for the new season should be updated by Season Launch. Years are included in the name for clarity.
 
-- [Challenge, Updates, and Resources (2022-2023)](https://www.firstinspires.org/resource-library/fll/challenge/challenge-and-resources)
-- [Rubrics (2022-2023)](https://firstinspiresst01.blob.core.windows.net/first-energize/fll-challenge/fll-challenge-superpowered-connect-rubrics-2022-23.pdf)
+- [Challenge, Updates, and Resources (2023-2024)](https://www.firstinspires.org/resource-library/fll/challenge/challenge-and-resources)
+
+
+- [Mission Model Notes (2022-2023)](Mission-Model-Notes)
+- [Rubrics (2022-2023)](https://firstinspiresst01.blob.core.windows.net/first-energize/fll-challenge/fll-challenge-superpowered-rubrics.pdf)
 - [Participation Rules (2022-2023)](https://firstinspiresst01.blob.core.windows.net/first-forward/fll-challenge/fll-challenge-participation-rules.pdf)
 - [Robot Game Rulebook (2022-2023)](https://firstinspiresst01.blob.core.windows.net/first-energize/fll-challenge/fll-challenge-superpowered-robot-game-rulebook.pdf)
-- Robot Game Rulebook - Interactive (2022-2023) - COMING SOON
+- [Robot Game Rulebook - Interactive (2022-2023)](https://firstinspiresst01.blob.core.windows.net/first-energize/fll-challenge/interactive-robot-game-rulebook/Digital%20RGR%20files/English/0001.html)
 - [Judging Session Flowchart (2022-2023)](https://firstinspiresst01.blob.core.windows.net/first-energize/fll-challenge/fll-challenge-superpowered-judging-session-flowchart.pdf)
 - [Mission Model Instructions (2022-2023)](https://www.firstlegoleague.org/season#mmbi)
-- [Mission Model Notes (2022-2023)](Mission-Model-Notes)

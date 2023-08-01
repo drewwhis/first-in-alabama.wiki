@@ -6,6 +6,6 @@ If you have any questions about any of the material, including participation, fe
 
 Want to know more about our divisions?
 
-- [*FIRST* LEGO League Challenge](Challenge) for ages 9 to 14 and/or grades 4th-8th
+- [*FIRST* LEGO League Challenge](Challenge) for ages 9 to 14 (US and Canada) and/or grades 4th-8th
 - [*FIRST* LEGO League Explore](Explore) for ages 6 to 10 and/or grades 2nd-4th
 - [*FIRST* LEGO League Discover](Discover) for ages 4 to 6 and/or grades PreK-1st
