@@ -22,10 +22,8 @@ Be aware that these links may apply to the previous season rather than the curre
 
 - [Challenge, Updates, and Resources (2023-2024)](https://www.firstinspires.org/resource-library/fll/challenge/challenge-and-resources)
 - [Mission Model Notes (2023-2024)](Mission-Model-Notes)
-
-- [Rubrics (2022-2023)](https://firstinspiresst01.blob.core.windows.net/first-energize/fll-challenge/fll-challenge-superpowered-rubrics.pdf)
-- [Participation Rules (2022-2023)](https://firstinspiresst01.blob.core.windows.net/first-forward/fll-challenge/fll-challenge-participation-rules.pdf)
-- [Robot Game Rulebook (2022-2023)](https://firstinspiresst01.blob.core.windows.net/first-energize/fll-challenge/fll-challenge-superpowered-robot-game-rulebook.pdf)
-- [Robot Game Rulebook - Interactive (2022-2023)](https://firstinspiresst01.blob.core.windows.net/first-energize/fll-challenge/interactive-robot-game-rulebook/Digital%20RGR%20files/English/0001.html)
-- [Judging Session Flowchart (2022-2023)](https://firstinspiresst01.blob.core.windows.net/first-energize/fll-challenge/fll-challenge-superpowered-judging-session-flowchart.pdf)
-- [Mission Model Instructions (2022-2023)](https://www.firstlegoleague.org/season#mmbi)
+- [Rubrics (2023-2024)](https://firstinspiresst01.blob.core.windows.net/first-in-show-masterpiece/fll-challenge/fll-challenge-masterpiece-rubrics-color.pdf)
+- [Participation Rules (2023-2024)](https://firstinspiresst01.blob.core.windows.net/first-forward/fll-challenge/fll-challenge-participation-rules.pdf)
+- [Robot Game Rulebook (2023-2024)](https://firstinspiresst01.blob.core.windows.net/first-in-show-masterpiece/fll-challenge/fll-challenge-masterpiece-rgr-en.pdf)
+- [Judging Session Flowchart (2023-2024)](https://firstinspiresst01.blob.core.windows.net/first-in-show-masterpiece/fll-challenge/fll-challenge-masterpiece-judging-session-flowchart.pdf)
+- [Mission Model Instructions (2023-2024)](http://www.firstlegoleague.org/season)
