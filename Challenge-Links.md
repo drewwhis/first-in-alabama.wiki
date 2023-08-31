@@ -23,7 +23,7 @@ Be aware that these links may apply to the previous season rather than the curre
 - [Challenge, Updates, and Resources (2023-2024)](https://www.firstinspires.org/resource-library/fll/challenge/challenge-and-resources)
 - [Mission Model Notes (2023-2024)](Mission-Model-Notes)
 - [Rubrics (2023-2024)](https://firstinspiresst01.blob.core.windows.net/first-in-show-masterpiece/fll-challenge/fll-challenge-masterpiece-rubrics-color.pdf)
-- [Participation Rules (2023-2024)](https://firstinspiresst01.blob.core.windows.net/first-forward/fll-challenge/fll-challenge-participation-rules.pdf)
+- [Participation Rules (2023-2024)](https://firstinspiresst01.blob.core.windows.net/first-in-show-masterpiece/fll-challenge/fll-challenge-masterpiece-participation-rules.pdf)
 - [Robot Game Rulebook (2023-2024)](https://firstinspiresst01.blob.core.windows.net/first-in-show-masterpiece/fll-challenge/fll-challenge-masterpiece-rgr-en.pdf)
 - [Judging Session Flowchart (2023-2024)](https://firstinspiresst01.blob.core.windows.net/first-in-show-masterpiece/fll-challenge/fll-challenge-masterpiece-judging-session-flowchart.pdf)
 - [Mission Model Instructions (2023-2024)](http://www.firstlegoleague.org/season)
