@@ -1,4 +1,5 @@
 - [Home](Home)
 - [*FIRST*<sup>&reg;</sup> LEGO<sup>&reg;</sup> League](FIRST-LEGO-League)
+- [*FIRST*<sup>&reg;</sup> Robotics Competition](FIRST-Robotics-Competition)
 - [FAQ](Frequently-Asked-Questions)
 - [Useful Links](Useful-Links)
