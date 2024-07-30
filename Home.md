@@ -1,11 +1,18 @@
-# *FIRST*<sup>&reg;</sup> LEGO<sup>&reg;</sup> League - Alabama Region
+# *FIRST*<sup>&reg;</sup> in Alabama
 
-Welcome to the *FIRST*<sup>&reg;</sup> LEGO<sup>&reg;</sup> League - Alabama Region wiki!
+Welcome to the *FIRST*<sup>&reg;</sup> in Alabama wiki!
 
-## [What is *FIRST* LEGO League?](FIRST-LEGO-League)
+## *FIRST*<sup>&reg;</sup> LEGO<sup>&reg;</sup> League
+
+### [What is *FIRST* LEGO League?](FIRST-LEGO-League)
 
 To learn about the various offerings available from *FIRST* LEGO League (FLL), click the link above!
 
+## *FIRST*<sup>&reg;</sup> Robotics Competition
+
+### [What is *FIRST* Robotics Competition?](FIRST-Robotics-Competition)
+
+To learn about *FIRST* Robotics Competition (FRC), click the link above!
 
 ## [Useful Links](Useful-Links)
 
